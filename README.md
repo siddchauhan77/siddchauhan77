@@ -54,15 +54,15 @@ Four research-backed brand cases across CeraVe, HelloFresh, Oura, and Caraway, p
 
 The work moves from audience tension and market evidence to an angle, production brief, test plan, and QA criteria. The Caraway case codes 28 active ads before proposing tests. Evidence, inference, and speculative creative work stay visibly separate.
 
-### 5. Uncle Shaan
+### 5. Proof Operations Lab
 
-**Editorial product design and interactive storytelling**
+**Human-reviewed AI workflow design**
 
-[Repository](https://github.com/siddchauhan77/uncle-shaan) | [Live experience](https://uncle-shaan.vercel.app) | [Companion: Uncle Sam](https://uncle-sam-ten.vercel.app)
+[Repository](https://github.com/siddchauhan77/workflow-approval-lab) | [Live demo](https://workflow-approval-lab.slothmaxx.chatgpt.site)
 
-A fan-made content discovery product built from 40 crawled URLs, roughly 14,000 lines of source material, and 45 attributed entries from Shaan Puri's public writing.
+One browser-based showcase for three review-heavy workflows: client inquiry to project brief, account evidence to qualified outreach draft, and owned interview to a distribution package.
 
-It turns a static archive into three coherent experiences: editorial scrollytelling, an oracle card, and a five-question diagnostic that routes readers to relevant source material. The companion Uncle Sam deployment shows the content system can transfer to a second archive without pretending the two builds are separate flagship ideas.
+Visitors inspect source material, edit structured drafts, approve or reject a revision, export a review-ready package, and see the measurement boundary. The demo uses fictional examples. It proves workflow design, approval controls, and inspectable handoffs. It does not claim customer adoption, live model results, or business impact.
 
 ## Full-stack email marketing and ghostwriting
 
@@ -112,6 +112,7 @@ The current public assets prove research, writing systems, and strategic judgmen
 
 | Project | What to inspect |
 | --- | --- |
+| [Uncle Shaan](https://uncle-shaan.vercel.app) | Public-source editorial product design, scrollytelling, and a diagnostic that routes readers to attributed material. |
 | [Wedify Product Archive](https://wedify-product-archive.vercel.app) | A preserved team-product page showing the wedding-planning workflow, Sidd's GTM and product contribution, and a 36-tool MCP integration prototype without presenting the service as active |
 | [Complaint Triage Reliability Harness](https://github.com/siddchauhan77/complaint-triage-harness) | Predeclared failure modes over 13,991 public CFPB complaints, including upstream information loss hidden by aggregate accuracy |
 | [BarkBox Personalization Case Study](https://github.com/siddchauhan77/barkbox-personalization-case-study) | Customer friction translated into an editable profile, exclusion rules, explainable recommendations, a PRD, launch logic, and a measurement plan |
