@@ -1,59 +1,88 @@
 # Sidd Chauhan
 
-I build AI, data and go-to-market systems that help teams make better decisions and act on them.
+## 8,423 alerts. 436 review prompts.
 
-**Enterprise AI implementation · Analytics & decision systems · AI-assisted GTM**
+In one independent project, I processed 3,724,889 NYC taxi records and turned an overwhelming alert queue into 436 ranked prompts for human investigation.
 
-I turn messy inputs into evidence, review decisions, working software and measurable next steps. My work covers data quality, agent orchestration, workflow approvals, failure recovery, customer research, and marketing operations.
+A 94.8% reduction in alerts to review, with evidence attached to each prompt.
 
-[Product and data portfolio](https://siddchauhan.vercel.app) · [Writing & email proof](https://proof-bank.vercel.app) · [Newsletter](https://draftstodone.substack.com) · [LinkedIn](https://www.linkedin.com/in/siddchauhan77/)
+That's the kind of problem I like working on.
 
-## Featured work
+I build AI, data and go-to-market systems for teams dealing with messy information, manual handoffs and decisions people need to trust. My background is in Data & AI consulting at Accenture and business analytics at UT Austin McCombs.
 
-| Project | What I built | Evidence |
-| --- | --- | --- |
-| [Audit Migration & Validation Console](https://github.com/siddchauhan77/enterprise-customer-launch-agent) | Public-data migration review console with exception triage, field-level evidence, approval history and sign-off exports | 43,448 successful FAC transfers; 996 cases for follow-up. Real public data, simulated review decisions. [Try it](https://enterprise-customer-launch-agent.vercel.app) · [42-second walkthrough](https://enterprise-customer-launch-agent.vercel.app/assets/audit-demo.mp4) |
-| [NYC Mobility Operations](https://github.com/siddchauhan77/nyc-mobility-operations) | Reproducible anomaly-review pipeline with data contracts, evidence receipts and a human-review queue | 3,724,889 official taxi records; 8,423 initial alerts reduced to 436 review prompts (94.8% reduction); 8/8 Phase 3 tests reported. [Case study](https://nyc-mobility-operations.vercel.app/?v=3ps) |
-| [Complaint Triage Reliability Harness](https://github.com/siddchauhan77/complaint-triage-harness) | Failure-injection tests for triage AI, including hidden failures by class and upstream information loss | Detected all five manifested failure modes in the reported evaluation. [Demo](https://complaint-triage-harness.vercel.app) |
-| [FunnelTeardown AI](https://github.com/siddchauhan77/funnel-teardown) | Multi-agent acquisition-funnel analysis with source citations, structured exports and provider fallbacks | Inspectable marketing decision report. [Product walkthrough](https://funnel-teardown.vercel.app) |
-| [Clay GTM Execution Sprint](https://github.com/siddchauhan77/clay-gtm-execution-sprint) | Account prioritization, enrichment, duplicate-safe simulated CRM handoff, account briefs, campaign plan and landing page | Research and campaign assets complete; outreach, replies and revenue remain unmeasured. [Portfolio source](https://github.com/siddchauhan77/clay-gtm-portfolio) |
-| [Proof Operations Lab](https://workflow-approval-lab.slothmaxx.chatgpt.site) | Three browser-based workflows for client intake, qualified outreach and content production, with editable drafts and human approval | Fictional examples, review gates and exportable assets; no claimed live customer adoption. |
+[Discuss your team's workflow on LinkedIn](https://www.linkedin.com/in/siddchauhan77/) · [Watch a 42-second project walkthrough](https://enterprise-customer-launch-agent.vercel.app/assets/audit-demo.mp4)
 
-These are independent projects and self-directed demonstrations, not claims of customer deployment, causal business impact or attributable revenue. See each repository for validation and limitations.
+---
 
-## Growth, creative strategy and writing
+## Pick a problem
 
-I use customer evidence to develop positioning, creative tests, email systems and founder-led content.
-
-| Working proof | What it demonstrates |
+| Your team needs to… | Start here |
 | --- | --- |
-| [Creative Strategy Portfolio](https://sidd-creative-strategy-portfolio.vercel.app/) | Research-backed brand cases across CeraVe, HelloFresh, Oura and Caraway. The Caraway case analyzes 28 active ads before proposing tests. |
-| [EEC and Ghostwriting Proof Bank](https://proof-bank.vercel.app) | Educational email courses, offer research, newsletter planning and social ghostwriting. |
-| [Copywriting Vault](https://copywriting-vault.vercel.app) | Searchable copywriting principles and templates for email, landing pages, outreach and sales pages. |
-| [Slack Marketing Asset Generator](https://github.com/siddchauhan77/slack-marketing-asset-generator) | An event-driven prototype that verifies requests, deduplicates retries, grounds a brand brief and generates review-ready creative. [Demo](https://slack-marketing-asset-generator.vercel.app) |
-| [Drafts to Done](https://draftstodone.substack.com) | My publishing channel for practical writing lessons. |
+| Put AI into an operational workflow with human review | [AI implementation](#ai-implementation-and-data) |
+| Make better use of data and inspect the evidence behind a decision | [AI implementation and data](#ai-implementation-and-data) |
+| Research accounts, improve a funnel or build marketing workflows | [GTM and growth](#gtm-and-growth) |
+| Explain a complex idea or design an interactive product | [Product and creative work](#product-and-creative-work) |
 
-The workflow: customer research → positioning → offer → lead magnet → email sequence → distribution → feedback. Client adoption, conversion lift and ghostwriting revenue remain unproved by these assets.
+## AI implementation and data
 
-## Implementation and technical foundation
+### An audit queue you can inspect
 
-- Data engineering and analytics: SQL, Python, AWS Glue, Azure DevOps, Power BI and Tableau.
-- AI implementation: agent workflows, MCP integrations, structured output, validation, approval controls and recovery paths.
-- Product and GTM: customer research, requirements, prioritization, measurement plans and creative testing.
-- MS Business Analytics, UT Austin McCombs. B.S. Public Health, Texas A&M. Based in Houston, Texas.
+[Audit Migration & Validation Console](https://github.com/siddchauhan77/enterprise-customer-launch-agent) uses public FAC data: 43,448 successful transfers and 996 cases for follow-up. The console brings field-level evidence, exceptions, approvals and sign-off exports into one place. Review decisions are simulated.
 
-[Graduate analytics projects](https://github.com/siddchauhan77/MSBA-UT-Austin) · [Data Science Projects Lab](https://github.com/siddchauhan77/Datascience-Projects-Lab) · [BarkBox product case study](https://github.com/siddchauhan77/barkbox-personalization-case-study) · [Learning-to-proof ledger](LEARNING-TO-PROOF.md)
+[Try the console](https://enterprise-customer-launch-agent.vercel.app) · [Watch the walkthrough](https://enterprise-customer-launch-agent.vercel.app/assets/audit-demo.mp4)
+
+### What happens when AI fails silently?
+
+[Complaint Triage Reliability Harness](https://github.com/siddchauhan77/complaint-triage-harness) injects failures into a triage workflow and measures what the checks detect. It identified all five manifested failure modes in the reported evaluation.
+
+[Try the demo](https://complaint-triage-harness.vercel.app)
+
+### 3.7 million records, one manageable review queue
+
+[NYC Mobility Operations](https://github.com/siddchauhan77/nyc-mobility-operations) combines data contracts, anomaly detection, evidence receipts and a human-review queue. Its reported Phase 3 test suite passed 8/8 tests.
+
+[Read the case study](https://nyc-mobility-operations.vercel.app/?v=3ps)
+
+[More AI implementation projects](PROJECTS.md#ai-implementation-and-decision-systems)
+
+## GTM and growth
+
+I bring the same evidence-first approach to customer research, positioning and acquisition.
+
+| Project | What to look for |
+| --- | --- |
+| [FunnelTeardown AI](https://funnel-teardown.vercel.app) · [Code](https://github.com/siddchauhan77/funnel-teardown) | Funnel diagnosis, cited research and structured reports |
+| [Clay GTM Execution Sprint](https://github.com/siddchauhan77/clay-gtm-execution-sprint) | Account prioritization, enrichment, CRM handoff and campaign assets |
+| [Slack Marketing Asset Generator](https://slack-marketing-asset-generator.vercel.app) · [Code](https://github.com/siddchauhan77/slack-marketing-asset-generator) | Brand context, event verification, duplicate handling and review-ready creative |
+| [Creative Strategy Portfolio](https://sidd-creative-strategy-portfolio.vercel.app/) | Ad research across CeraVe, HelloFresh, Oura and Caraway. The Caraway study examines 28 active ads before proposing creative tests. |
+
+[More GTM, content and writing projects](PROJECTS.md#gtm-marketing-and-creative-operations)
+
+## Product and creative work
+
+I also build interactive experiences for learning and product exploration. I work across code, photography, video and writing.
+
+- [Workflow Approval Lab](https://workflow-approval-lab.slothmaxx.chatgpt.site): a fictional client intake workflow with human approval.
+- [BarkBox personalization](https://barkbox-personalization-case-study-0823.slothmaxx.chatgpt.site): a product strategy concept for more relevant subscriptions.
+- [Cube Coach](https://exploded-rubiks-cube.slothmaxx.chatgpt.site): an interactive 3D Rubik's Cube with a controllable exploded view.
+- [Writing and email portfolio](https://proof-bank.vercel.app): educational email courses, newsletter planning and ghostwriting samples.
+
+[Browse all selected projects](PROJECTS.md) · [Main portfolio](https://siddchauhan.vercel.app) · [Read my newsletter](https://draftstodone.substack.com)
 
 ## How I work
 
-1. Identify the costly decision or workflow failure.
-2. Separate verified evidence from inference and unknowns.
-3. Build a small, useful artifact or working system.
-4. Test the failure paths and document the limits.
-5. Use the result to decide the next action.
+Start with the decision or workflow that breaks. Trace its inputs, define what good output looks like, build a working example and test failure paths. Document the evidence so someone else knows what to trust and what still needs work.
 
-## Let's work together
+My technical foundation includes SQL, Python, AWS Glue, Azure DevOps, Power BI and Tableau. I also work with agent workflows, MCP integrations, structured outputs, evaluation and approval controls.
 
-I'm interested in enterprise AI implementation, solutions consulting, data and GTM systems, and forward-deployed AI work.
+MS Business Analytics, UT Austin McCombs. B.S. Public Health, Texas A&M. Based in Houston, Texas.
 
-If your team has a messy customer, operational, data or marketing decision, [message me on LinkedIn](https://www.linkedin.com/in/siddchauhan77/). Tell me where the current process breaks.
+The featured projects are independent studies or prototypes. Technical results describe their documented evaluations, not customer deployment, revenue or business impact.
+
+## Let's talk about the problem you're trying to solve
+
+I'm interested in forward-deployed AI, enterprise implementation, solutions consulting, data and GTM engineering.
+
+If you have an AI pilot stuck in demo mode, a data workflow nobody trusts yet, or a marketing process full of manual steps, I'd like to hear where it breaks.
+
+[Message me on LinkedIn](https://www.linkedin.com/in/siddchauhan77/). Include the workflow or role you're working on, and we can talk through it.
