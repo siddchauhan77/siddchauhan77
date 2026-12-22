@@ -12,6 +12,11 @@ I build AI, data and go-to-market systems for teams dealing with messy informati
 
 [Discuss your team's workflow on LinkedIn](https://www.linkedin.com/in/siddchauhan77/) · [Watch a 42-second project walkthrough](https://enterprise-customer-launch-agent.vercel.app/assets/audit-demo.mp4)
 
+
+[![18-second project showreel: AI reliability, data analysis, marketing, product design, 3D and simulation projects](assets/project-showreel.gif)](PROJECTS.md)
+
+18-second reel of selected project captures and labeled design studies across Vercel and ChatGPT Sites. [Browse the project library](PROJECTS.md).
+
 ---
 
 ## Pick a problem
