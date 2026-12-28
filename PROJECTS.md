@@ -4,6 +4,25 @@
 
 A practical way to browse my work by the problem you care about. Each case identifies the artifact, its purpose and its evidence. Independent studies, prototypes and simulations are labeled separately from professional experience.
 
+![18-second project showreel: AI reliability, data analysis, marketing, product design, 3D and simulation projects](assets/project-showreel.gif)
+
+18-second reel of selected project captures and labeled design studies across Vercel and ChatGPT Sites.
+
+## Games and worlds
+
+| Project | What you do there | Open it |
+| --- | --- | --- |
+| Undersleep | Put a target to sleep, go down through nested dreams and plant one idea. Solo with bots, or with friends. | [Play](https://claude.ai/artifact/XKcmVfyUdXGrUuNGVjqQaM) |
+| Apex India | Race on 4 Indian tracks against 8 rivals, a friend on split screen or friends in a private race. | [Drive](https://apex-india-kochi.vercel.app) |
+| Collage Commons | Search 1,051 vintage pictures printed between 1613 and 1933. 499 are already cut out. | [Browse](https://collage-commons.vercel.app) |
+| Library of Alexandria | Walk through a 3D reconstruction of the Library, about 25 BC, with every guess marked. | [Walk in](https://claude.ai/artifact/HeKMTcid5qTsWZAHjFS5Mf) |
+| The Discourse, walked | Walk through Descartes' Discourse on the Method, drawn as an engraving. | [Walk in](https://claude.ai/artifact/945xKxZM6tAR8p73oQB5fx) |
+| Spacetime Bench | Hover near a black hole, drop a probe or fly through a wormhole. The light is traced live. | [Try it](https://claude.ai/artifact/65MTcH8SSNvqLZZNYtgzR7) |
+| Where Feelings Live | See where people feel each emotion in the body. | [Look](https://claude.ai/artifact/83iLdnhQqeK2AQciTKcU49) |
+| The Leaky Inbox Game | Spend 60 seconds finding out how much money your inbox is leaking. | [Play](https://claude.ai/artifact/1qAoVP5kz1uGug8YB8Gt6J) |
+
+[See the rest on my Claude page](https://claude.ai/u/siddchauhan)
+
 ## AI implementation and decision systems
 
 | Project | Problem explored | Inspect the work |

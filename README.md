@@ -1,5 +1,36 @@
 # Sidd Chauhan
 
+<a href="https://claude.ai/artifact/XKcmVfyUdXGrUuNGVjqQaM"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/undersleep-still.webp"><img src="assets/undersleep.webp" width="100%" alt="Four people in long coats stand in a rainy street. The eyes close, and each time they open the four are somewhere else: a floating library, a desert under a giant clock, a grey shore, the sea floor."></picture></a>
+
+**You board a night flight, put a stranger to sleep and climb down through their dreams to leave one idea behind.** Then you have to get out before they wake.
+
+That's Undersleep, a game I made that runs in your browser. Play it with a crew of bots or bring your friends. [**Go&nbsp;under**](https://claude.ai/artifact/XKcmVfyUdXGrUuNGVjqQaM)
+
+I build worlds you can walk into, and AI and data systems you can check. If your team needs the second kind, [message me on LinkedIn](https://www.linkedin.com/in/siddchauhan77/) or [skip to that work](#8423-alerts-436-review-prompts).
+
+---
+
+## Pick a door
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://apex-india-kochi.vercel.app"><img src="assets/apex-india.webp" width="100%" alt="A race car on a wet start line at sunset, with Kochi's fishing nets behind it"></a><br><b><a href="https://apex-india-kochi.vercel.app">Apex India</a></b><br>Race through a wet Kochi at sunset, past the fishing nets. 4 tracks, 8 rivals, and split screen for two.</td>
+<td width="50%" valign="top"><a href="https://collage-commons.vercel.app"><img src="assets/collage-commons.webp" width="100%" alt="The Collage Commons front page: a rooster, a parrot, flowers and a man with oranges, all cut out of old prints"></a><br><b><a href="https://collage-commons.vercel.app">Collage Commons</a></b><br>A rooster, a butterfly and 1,049 more vintage pictures, free to use. 499 are already cut out for you.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://claude.ai/artifact/HeKMTcid5qTsWZAHjFS5Mf"><img src="assets/library-of-alexandria.webp" width="100%" alt="A 3D reconstruction of the harbour at Alexandria at dusk, with the lighthouse"></a><br><b><a href="https://claude.ai/artifact/HeKMTcid5qTsWZAHjFS5Mf">Library of Alexandria</a></b><br>Its building has never been found. So I rebuilt it in 3D, with every guess marked.</td>
+<td width="50%" valign="top"><a href="https://claude.ai/artifact/945xKxZM6tAR8p73oQB5fx"><img src="assets/the-discourse-walked.webp" width="100%" alt="A palace under a sun, drawn in fine black lines like an old engraving"></a><br><b><a href="https://claude.ai/artifact/945xKxZM6tAR8p73oQB5fx">The Discourse, walked</a></b><br>Descartes wanted to know what's really true. Walk through his answer, drawn like an old engraving.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://claude.ai/artifact/65MTcH8SSNvqLZZNYtgzR7"><img src="assets/spacetime-bench.webp" width="100%" alt="A black hole with a bright ring of light bent around it"></a><br><b><a href="https://claude.ai/artifact/65MTcH8SSNvqLZZNYtgzR7">Spacetime Bench</a></b><br>Drop a probe into a black hole and watch it freeze at the edge. Or fall in yourself.</td>
+<td width="50%" valign="top"><a href="https://claude.ai/u/siddchauhan"><img src="assets/claude-page.webp" width="100%" alt="Six small scenes: a hall of scrolls, a wormhole, a man at a stove, a floating library, a courtyard and a stair of small jobs"></a><br><b><a href="https://claude.ai/u/siddchauhan">Everything else on my Claude page</a></b><br>Where in the body do people feel envy? How much money is your inbox leaking? Both answers are in here.</td>
+</tr>
+</table>
+
+I build with AI tools like Claude, and a few of these also use Blender and three.js. They all open in your browser, with nothing to install.
+
+---
+
 ## 8,423 alerts. 436 review prompts.
 
 In one independent project, I processed 3,724,889 NYC taxi records and turned an overwhelming alert queue into 436 ranked prompts for human investigation.
@@ -11,11 +42,6 @@ That's the kind of problem I like working on.
 I build AI, data and go-to-market systems for teams dealing with messy information, manual handoffs and decisions people need to trust. My background is in Data & AI consulting at Accenture and business analytics at UT Austin McCombs.
 
 [Discuss your team's workflow on LinkedIn](https://www.linkedin.com/in/siddchauhan77/) · [Watch a 42-second project walkthrough](https://enterprise-customer-launch-agent.vercel.app/assets/audit-demo.mp4)
-
-
-[![18-second project showreel: AI reliability, data analysis, marketing, product design, 3D and simulation projects](assets/project-showreel.gif)](PROJECTS.md)
-
-18-second reel of selected project captures and labeled design studies across Vercel and ChatGPT Sites. [Browse the project library](PROJECTS.md).
 
 ---
 
@@ -65,7 +91,7 @@ I bring the same evidence-first approach to customer research, positioning and a
 
 ## Product and creative work
 
-I also build interactive experiences for learning and product exploration. I work across code, photography, video and writing.
+The [games and worlds above](#pick-a-door) are one half of this. These are the product half. I work across code, photography, video and writing.
 
 - [Workflow Approval Lab](https://workflow-approval-lab.slothmaxx.chatgpt.site): a fictional client intake workflow with human approval.
 - [BarkBox personalization](https://barkbox-personalization-case-study-0823.slothmaxx.chatgpt.site): a product strategy concept for more relevant subscriptions.
